@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="600.0" prefWidth="700.0" style="-fx-background-color: #000000;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.univartois.butinfo.ihm.controller.PacManGameOverController">
+   <top>
+      <HBox alignment="CENTER" prefHeight="60.0" spacing="50.0" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView>
+               <image>
+                  <Image url="@images/apple.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/melon.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/cherries.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/apple.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/cherries.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/apple.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/melon.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/strawberry.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/apple.png" />
+               </image>
+            </ImageView>
+            <ImageView>
+               <image>
+                  <Image url="@images/cherries.png" />
+               </image>
+            </ImageView>
+         </children></HBox>
+   </top>
+   <bottom>
+      <HBox alignment="CENTER" prefHeight="50.0">
+         <children>
+<Button fx:id="restartButton" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onRestartClicked" prefHeight="60.0" prefWidth="160.0" style="-fx-background-color: transparent; -fx-border-color: #0000FF; -fx-border-width: 4; -fx-border-radius: 30; -fx-background-radius: 30;" text="Restart ?" textAlignment="CENTER" textFill="#fff200">
+   <font>
+      <Font name="System Bold" size="22.0" />
+   </font>
+   <cursor>
+      <Cursor fx:constant="HAND" />
+   </cursor>
+</Button>
+         </children>
+      </HBox>
+   </bottom>
+   <center>
+      <StackPane BorderPane.alignment="CENTER">
+         <children>
+            <GridPane fx:id="gameGrid" />
+            <Pane fx:id="entityLayer">
+               <children>
+                  <Label alignment="CENTER" layoutY="70.0" maxWidth="1.7976931348623157E308" prefHeight="351.0" prefWidth="750.0" text="Victory" textAlignment="CENTER" textFill="YELLOW" underline="true">
+                     <font>
+                        <Font name="System Bold Italic" size="47.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="scoreLabel" alignment="CENTER" layoutX="1.0" layoutY="321.0" maxWidth="1.7976931348623157E308" prefHeight="60.0" prefWidth="750.0" text="Score total : 0" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="25.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="49.0" fitWidth="50.0" layoutX="404.0" layoutY="400.0">
+                     <image>
+                        <Image url="@images/afraid.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="626.0" layoutY="400.0">
+                     <image>
+                        <Image url="@images/pacman.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="236.0" layoutY="398.0">
+                     <image>
+                        <Image url="@images/orange.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="326.0" layoutY="398.0">
+                     <image>
+                        <Image url="@images/pink.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="160.0" layoutY="399.0">
+                     <image>
+                        <Image url="@images/hurt.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="495.0" layoutY="398.0">
+                     <image>
+                        <Image url="@images/blue.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="86.0" layoutY="399.0">
+                     <image>
+                        <Image url="@images/hurt.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="676.0" layoutY="400.0">
+                     <image>
+                        <Image url="@images/megagum.png" />
+                     </image>
+                  </ImageView>
+               </children></Pane>
+         </children>
+      </StackPane>
+   </center>
+</BorderPane>
