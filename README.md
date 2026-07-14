@@ -6,8 +6,7 @@ Le jeu a été entièrement réalisé en **Java** avec **JavaFX**, avec pour obj
 
 ## 🌐 Lien
 
-(https://github.com/baptiste-wagee/PacMan)
-
+[(PacMan)](https://github.com/baptiste-wagee/PacMan)
 ## 📖 À propos du projet
 
 PacMan est une reproduction du célèbre jeu d'arcade où le joueur contrôle Pac-Man et doit récupérer toutes les pastilles tout en évitant les fantômes.
